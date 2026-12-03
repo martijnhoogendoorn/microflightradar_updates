@@ -1,9 +1,9 @@
 {
-  "version": 18,
-  "name": "1.0.18",
+  "version": 19,
+  "name": "1.0.19",
   "file": "firmware.bin",
   "size": 6379792,
-  "md5": "eb0c7f3ebad48c12690a380495d7fb10",
+  "md5": "af86cf5670cc413d320952ee677577d4",
   "notes": "",
   "mandatory": true
 }
